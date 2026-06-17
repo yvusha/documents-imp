@@ -14,3 +14,4 @@ S.No
 	cat tms-qa1-aks-cert-pfx.pem | base64 -w 0 > cert.log
 2	Create DNS maping ticket with firewall team with Arecord
 3	
+Commands used to convert the pfx to keyvault secrets
